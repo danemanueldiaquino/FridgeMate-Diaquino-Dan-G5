@@ -21,3 +21,5 @@ media/
 # Environment files
 .env.*
 !.env.example
+# Collected Django static files
+staticfiles/
